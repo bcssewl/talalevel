@@ -1,6 +1,6 @@
 # talalevel
 
-Tala Level from the command line. It runs the same tools an AI app connected to Tala Level runs, with a workspace's
+[TalaLevel](https://talalevel.com) from the command line. It runs the same tools an AI app connected to Tala Level runs, with a workspace's
 API key; the key's permissions decide what it may read, change and send.
 
 ```sh
@@ -17,3 +17,5 @@ npx talalevel send_text --lead_id 123 --text "Hi Sam, Dan here." --yes
   an agent passes it only once the person has said yes. Batches, waves and runs are previewed first, and the start
   takes the preview's id.
 - `TALALEVEL_KEY` overrides the saved key; `TALALEVEL_URL` points at another address of the app.
+
+TalaLevel is a sales CRM with a dialer, texting and email built in: https://talalevel.com. Docs for this command line: https://talalevel.com/docs/cli/.

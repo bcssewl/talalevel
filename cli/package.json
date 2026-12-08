@@ -1,6 +1,6 @@
 {
   "name": "talalevel",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Tala Level from the command line: leads, calls, texts, emails, tasks and lists, with a workspace's API key.",
   "type": "module",
   "bin": {
@@ -14,7 +14,7 @@
     "node": ">=20"
   },
   "license": "MIT",
-  "homepage": "https://app.talalevel.com",
+  "homepage": "https://talalevel.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bcssewl/talalevel.git",
