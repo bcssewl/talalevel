@@ -1,11 +1,19 @@
-# TalaLevel for AI agents and the command line
+# TalaLevel for developers and AI agents
 
 Let Claude, ChatGPT, Cursor or a shell script work your sales follow-up: find a lead, read every call, text and
 email with them, prep the next call, plan the day, add notes and tasks, and send texts and emails once you say yes.
 
-[TalaLevel](https://talalevel.com) is a dialer, texting and email app for people who sell by phone. This repo is
-the open part: the MCP connector's plugin for Claude Code and the `talalevel` command line. You need a TalaLevel
-account to use either.
+[TalaLevel](https://talalevel.com) is a sales CRM with calling, texting, email and LinkedIn built in. This repo is the open part. You need
+a TalaLevel workspace to use it.
+
+| | What it is | Install |
+| --- | --- | --- |
+| [`sdk`](sdk) | Every operation of the API, typed, for Node, Bun and edge servers | `npm install @talalevel/sdk` |
+| [`phone`](phone) | A salesperson's phone in your own web page | `npm install @talalevel/phone` |
+| [`cli`](cli) | The same operations from a terminal | `npx talalevel` |
+| [`plugins/talalevel`](plugins/talalevel) | The connector and a skill for Claude Code | see below |
+
+The API's own pages are at [talalevel.com/docs](https://talalevel.com/docs/).
 
 ## What you can ask
 
@@ -40,12 +48,12 @@ Claude Code asks you to sign in.
 ## Command line
 
 ```sh
-npx talalevel login          # paste a key from Settings → API and webhooks
-npx talalevel tools          # what this key may do
-npx talalevel get_lead --lead_id 123
+npx talalevel login               # an owner opens a link and says yes; the key is saved here
+npx talalevel commands move a deal
+npx talalevel deals move --deal 12 --stage 9
 ```
 
-The same tools by the same names, for scripts and loops. See [`cli/README.md`](cli/README.md).
+See [`cli/README.md`](cli/README.md).
 
 ## What the agent can and cannot do
 

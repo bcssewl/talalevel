@@ -1,7 +1,7 @@
 {
   "name": "talalevel",
-  "version": "0.1.2",
-  "description": "Tala Level from the command line: leads, calls, texts, emails, tasks and lists, with a workspace's API key.",
+  "version": "0.2.0",
+  "description": "Tala Level from the command line: every operation of its API as a command, with a workspace's key.",
   "type": "module",
   "bin": {
     "talalevel": "bin/talalevel.mjs"
